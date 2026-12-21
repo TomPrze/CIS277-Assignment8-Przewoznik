@@ -116,3 +116,6 @@ Cafeteria 11 with 7 requests.
 Library 10 was saved for return before the root was replaced. The vector was then reduced by one using pop_back(), so the removed record is no longer part of the heap.
 ### Why can serving three rooms use fewer operations than sorting the whole directory?
 Using a heap lets us remove the three highest-priority rooms in O(log n) time per removal while sorting the entire directory would take O(n log n) time.
+
+## AI Use
+ChatGPT was used to help create the student test code and writing the helper function siftDown().
