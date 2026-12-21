@@ -92,30 +92,27 @@ PASS unsigned boundary values
 ```
 
 ### Student Test
-Checks to see if the program handles tied requests and names correctly.
+Checks to see if the program handles tied requests and names correctly. Below is the order input:
+```
+31 | Library | 5
+10 | Library | 5
+24 | Computer Lab | 5
+```
+After running:
 ```
 24 | Computer Lab | 5
 10 | Library | 5
 31 | Library | 5
 ```
+The heap was ordered correctly.
 
 ### Validator
-```
-PASS empty
-PASS one room, zero requests
-PASS two rooms
-PASS lecture example, stop after three
-PASS lecture example, drain the heap
-PASS ties by location and numeric ID
-PASS left child only during repair
-PASS already heap ordered, build only
-PASS unsigned boundary values
-9/9 checks passed
-```
-
+The validator completed successfully with 9/9 checks passed.
 
 ## Questions
 ### Which room does the new root represent?
 Cafeteria 11 with 7 requests.
 ### Explain what happened to the removed record and why it no longer appears in the vector.
 Library 10 was saved for return before the root was replaced. The vector was then reduced by one using pop_back(), so the removed record is no longer part of the heap.
+### Why can serving three rooms use fewer operations than sorting the whole directory?
+Using a heap lets us remove the three highest-priority rooms in O(log n) time per removal while sorting the entire directory would take O(n log n) time.
