@@ -68,6 +68,51 @@ To run the validator:
 ```sh
 python validate.py
 ```
+## Tests and Results
+### Main
+```
+10 | Library | 9
+11 | Cafeteria | 7
+52 | Media Center | 6
+```
+The results of main.cpp are exactly as predicted.
+
+### Public Tests
+```
+PASS empty
+PASS one room, zero requests
+PASS two rooms
+PASS lecture example, stop after three
+PASS lecture example, drain the heap
+PASS ties by location and numeric ID
+PASS left child only during repair
+PASS already heap ordered, build only
+PASS unsigned boundary values
+9/9 checks passed
+```
+
+### Student Test
+Checks to see if the program handles tied requests and names correctly.
+```
+24 | Computer Lab | 5
+10 | Library | 5
+31 | Library | 5
+```
+
+### Validator
+```
+PASS empty
+PASS one room, zero requests
+PASS two rooms
+PASS lecture example, stop after three
+PASS lecture example, drain the heap
+PASS ties by location and numeric ID
+PASS left child only during repair
+PASS already heap ordered, build only
+PASS unsigned boundary values
+9/9 checks passed
+```
+
 
 ## Questions
 ### Which room does the new root represent?
